@@ -1,0 +1,9 @@
+export 'src/cli/input_helper.dart';
+export 'src/cli/menu.dart';
+export 'src/data/cinema_database.dart';
+export 'src/domain/identity.dart';
+export 'src/domain/movie.dart';
+export 'src/domain/hall.dart';
+export 'src/domain/session.dart';
+export 'src/domain/ticket.dart';
+export 'src/domain/employee.dart';
